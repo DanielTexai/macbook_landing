@@ -19,7 +19,7 @@ const ProductViewer = () => {
             <h1>Take a closer look</h1>
 
             <div className="controls">
-                <p className="info">MacBook pro {scale} in {color}</p>
+                {/*<p className="info">MacBook pro | Available in 14" and 16" in space Grey and Dark Colors</p>*/}
 
                 <div className="flex-center gap-5 mt-5">
                     <div className="color-control">
